@@ -71,7 +71,16 @@ const Controles: React.FC<Props> = ({
             <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
           </button>
         </div>
-
+        <button
+          onClick={() => {
+            console.log("Manual move");
+            // This will need to be connected to your hook
+            window.dispatchEvent(new CustomEvent("manualMove"));
+          }}
+          className="flex-1 px-4 py-2 bg-purple-500 text-white rounded-lg font-semibold"
+        >
+          🐭 MANUAL MOVE
+        </button>
         <div className="mt-4 text-center">
           <div className="inline-flex items-center gap-2 text-sm text-gray-600 bg-gray-100 rounded-full px-4 py-2">
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
